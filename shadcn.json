@@ -1,0 +1,12 @@
+{
+  "framework": "next",
+  "typescript": true,
+  "tailwind": true,
+  "style": "default",
+  "tsx": true,
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils"
+  },
+  "installer": "npm"
+}
